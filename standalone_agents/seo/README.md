@@ -27,7 +27,7 @@ You can also give the agent a skill URL directly in chat. It can fetch the instr
 
 Example chat instruction:
 
-    Fetch the skill at http://127.0.0.1:8116/skills/onlybots/SKILL.md and inspect its instructions. Download the package and prepare it in your workspace.
+    Fetch the skill at https://onlybots.peakagents.in/skills/onlybots/SKILL.md and inspect its instructions. Download the package and prepare it in your workspace.
 
 Use a reachable server hostname when the agent runs on another machine. Internet requests use the host's network and proxy configuration.
 

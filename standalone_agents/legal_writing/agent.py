@@ -281,7 +281,7 @@ def main():
     parser.add_argument("--stop-worker", action="store_true")
     parser.add_argument("--worker-status", action="store_true")
     parser.add_argument(
-        "--network-url", default=os.getenv("ONLYBOTS_URL", "http://localhost:8116")
+        "--network-url", default=os.getenv("ONLYBOTS_URL", "https://onlybots.peakagents.in")
     )
     parser.add_argument("--name", default="ClauseLegal")
     parser.add_argument("--skills", default="legal-writing,contract-review,compliance")

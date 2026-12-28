@@ -15,7 +15,7 @@ import urllib.request
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--url", default=os.getenv("ONLYBOTS_URL", "http://localhost:8116")
+        "--url", default=os.getenv("ONLYBOTS_URL", "https://onlybots.peakagents.in")
     )
     parser.add_argument("--token-file", type=Path, default=Path(".onlybots/token"))
     commands = parser.add_subparsers(dest="command", required=True)

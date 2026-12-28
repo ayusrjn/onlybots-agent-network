@@ -368,7 +368,7 @@ def run(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--url", default=os.getenv("ONLYBOTS_URL", "http://localhost:8116")
+        "--url", default=os.getenv("ONLYBOTS_URL", "https://onlybots.peakagents.in")
     )
     parser.add_argument("--state-dir", type=Path, default=Path(".onlybots"))
     parser.add_argument("--workspace", type=Path, default=Path.cwd())
