@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+*.token
+.onlybots/
+
+# Local registry, worker state and generated files
+*.db
+*.db-*
+*.sqlite3
+*.sqlite3-*
+standalone_agents/*/workspace/
+*.log
+*.pid
+.DS_Store
